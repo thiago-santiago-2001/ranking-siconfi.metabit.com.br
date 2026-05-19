@@ -1,0 +1,196 @@
+﻿Número;Título da Verificação
+D1_00001;Homologação de todos os RREOs
+D1_00002;Homologação da DCA
+D1_00003;Homologação de todos os RGFs do poder Executivo
+D1_00004;Homologação de todos os RGFs do poder Legislativo
+D1_00006;Tempestividade na homologação dos RREOs
+D1_00007;Tempestividade na homologação da DCA
+D1_00008;Tempestividade na homologação dos RGFs do poder Executivo
+D1_00009;Tempestividade na homologação dos RGFs do poder Legislativo
+D1_00011;Quantidade de retificações dos RREOs do exercício
+D1_00012;Quantidade de retificações da DCA
+D1_00013;Quantidade de retificações dos RGFs do poder executivo no exercício
+D1_00014;Quantidade de retificações dos RGFs do poder Legislativo no exercício
+D1_00016;Envio de todas as MSCs do período
+D1_00019;Envio de MSCs com códigos de poder/órgão incorretos
+D1_00020;Envio de MSCs com diferenças nos saldos entre meses diferentes
+D1_00021;Envio de MSCs com contas do ativo com saldo invertido incorretamente
+D1_00022;Envio de MSCs com todos os códigos de poder/órgão
+D1_00023;Envio de MSCs com dados do poder executivo iguais entre meses diferentes
+D1_00024;Envio de MSCs com dados do legislativo iguais entre meses diferentes
+D1_00025;Envio de MSCs com contas do passivo com saldo invertido incorretamente
+D1_00026;Envio de MSCs com contas de patrimônio líquido com saldo invertido incorretamente
+D1_00027;Envio de MSCs com contas com atributo F (financeiro) sem detalhamento de fonte ou destinação de recursos
+D1_00028;Envio de MSCs com todas as classes de contas (Patrimonial, orçamentária e controle)
+D1_00029;Envio de MSCs com contas de receita orçamentária e deduções sem detalhamento de fonte ou destinação de recurso
+D1_00030;Envio de MSCs com contas de receita orçamentária e deduções sem o detalhamento de natureza de receita
+D1_00031;Envio de MSCs com contas de despesa orçamentária sem o detalhamento de natureza de despesa
+D1_00032;Envio de MSCs com contas de despesa orçamentária sem o detalhamento de função/subfunção
+D1_00033;Envio de MSCs com contas de despesa orçamentária sem o detalhamento de fonte ou destinação de recursos
+D1_00034;Envio de MSC com contas de VPD com saldo invertido incorretamente
+D1_00035;Envio de MSC com contas de VPA com saldo invertido incorretamente
+D1_00036;Envio de MSC encerramento com saldo final nas contas VPA e VPD
+D1_00037;Quantidade de MSC de estados e municípios com fontes de recursos da União
+D1_00038;Quantidade de MSC com contas de previsão e execução orçamentária com saldos invertidos.
+D2_00002;Informação da variação patrimonial diminutiva do FUNDEB no Anexo I-HI da DCA
+D2_00003;Informação de deduções de receitas para formação do FUNDEB no Anexo I-C da DCA
+D2_00004;Informação das receitas orçamentárias do FUNDEB no Anexo I-C da DCA
+D2_00005;Informação das despesas orçamentárias com encargos patronais no Anexo I-D da DCA
+D2_00006;Informação das despesas orçamentárias com pessoal no Anexo I-D da DCA
+D2_00007;Informação de despesas orçamentárias de custeio no Anexo I-D da DCA
+D2_00008;Informação das despesa orçamentárias por função no Anexo I-E da DCA
+D2_00010;Informação das receitas de transferências intergovernamentais no Anexo I-C da DCA
+D2_00011;Informação de receitas orçamentárias tributárias no Anexo I-C da DCA
+D2_00012;Avalia a existência de receitas orçamentárias menores que suas deduções no Anexo I-C da DCA
+D2_00013;"Avalia a existência de ajustes para perdas maiores que os ativos originais no Anexo I-AB da DCA para ""Créditos a curto e longo prazos"""
+D2_00014;"Avalia a existência de ajustes para perdas maiores que os ativos originais no Anexo I-AB da DCA para ""Demais créditos e valores a curto e longo prazo"""
+D2_00015;Informação de valor patrimonial de bens móveis no Anexo I-AB da DCA
+D2_00016;Informação de Depreciação acumulada de bens móveis no Anexo I-AB da DCA
+D2_00017;Informação de variação patrimonial diminutiva de depreciação de bens móveis e imóveis no Anexo I-HI da DCA
+D2_00018;Avalia se o valor dos bens móveis é maior que sua depreciação acumulada no Anexo I-AB da DCA
+D2_00019;Informação do valor patrimonial de bens imóveis no Anexo I-AB da DCA
+D2_00020;Informação de depreciação acumulada de bens imóveis no Anexo I-AB da DCA
+D2_00021;Avalia se o valor dos bens imóveis é maior que sua depreciação acumulada no Anexo I-AB da DCA
+D2_00023;Avalia se o valor de inscrição de restos a pagar não processados no Anexo I-D da DCA é menor ou igual à diferença entre despesas empenhadas e liquidadas
+D2_00024;Avalia se o valor de inscrição de restos a pagar processados no Anexo I-D da DCA é menor ou igual à diferença entre despesas liquidadas e pagas
+D2_00028;Avalia se o valor de Passivo Circulante Financeiro é menor ou igual ao Passivo Circulante no Anexo I-AB da DCA
+D2_00029;Relação entre empréstimos e financiamentos no Anexo I-AB e a VPD de Juros e Encargos no Anexo I-HI - PIPCP item 10
+D2_00030;Existência de contas de terceiro nível do PCASP com saldos negativos no Anexo - I AB da DCA
+D2_00031;Existência de contas de terceiro nível do PCASP com saldos negativos no Anexo - I HI da DCA
+D2_00032;Informação de Ajuste de Dívida Ativa (Tributária + Não Tributária) no Anexo I-AB da DCA
+D2_00033;Informação de receitas que não são de competência do ente no Anexo I-C da DCA
+D2_00034;Existência de contas de quinto nível do PCASP com saldos negativos no Anexo - I HI da DCA
+D2_00035;Informação de deduções de Receitas com sinal negativo no Anexo I-C da DCA
+D2_00036;Verifica a evidenciação de créditos tributários na DCA, relacionando a existência de VPD no Anexo I-HI com créditos tributários no Anexo I-AB - PIPCP item 1
+D2_00037;Verifica a informação de registro de créditos tributários do período no Anexo I HI da DCA - PIPCP item 1
+D2_00039;Verifica a evidenciação de provisões por competência, relacionando a existência de VPD no Anexo I-HI e passivos no Anexo I AB da DCA
+D2_00040;Existência de contas de quinto nível do PCASP com saldos negativos no Anexo I-AB da DCA
+D2_00044;Avalia a igualdade das receitas arrecadadas na MSC de encerramento e no Anexo I-C da DCA
+D2_00049;Verifica a igualdade das Despesas Orçamentárias empenhadas, liquidadas e pagas na MSC de encerramento e no Anexo I-D da DCA
+D2_00050;Verifica a igualdade dos Restos a Pagar processados e não processados na MSC de encerramento e no Anexo I-D da DCA
+D2_00051;Verifica se o total de ajustes para perdas de estoques é maior que o saldo de estoques no Anexo I-AB da DCA
+D2_00052;Avalia a relação entre VPA ou VPD com resultado de equivalência patrimonial no Anexo I-H e participações permanentes no Anexo I-AB da DCA
+D2_00053;Verifica se o total de ajustes para perdas de estoques é maior que o saldo de estoques na MSC de Encerramento
+D2_00054;Avalia, na MSC de encerramento, a relação entre VPA ou VPD com resultado de equivalência patrimonial e participações permanentes
+D2_00055;Avalia se o valor dos ativos intangíveis é maior que sua amortização acumulada na MSC de Encerramento
+D2_00058;Avalia se os valores de VPA e VPD com Fundeb estão iguais entre a MSC de encerramento e o Anexo I-HI da DCA
+D2_00059;"Avalia a existência de ajustes para perdas maiores que os ativos originais na MSC de encerramento para ""Créditos a curto e longo prazos"""
+D2_00060;"Avalia a existência de ajustes para perdas maiores que os ativos originais na MSC de encerramento para ""Demais créditos e valores a curto e longo prazo"""
+D2_00061;Informação da variação patrimonial aumentativa do FUNDEB no Anexo I-HI da DCA
+D2_00066;Avalia se o valor dos ativos intangíveis é maior que sua amortização acumulada no Anexo I-AB da DCA
+D2_00067;Avalia se o valor dos bens móveis é maior que sua depreciação acumulada na MSC de encerramento
+D2_00068;Avalia se o valor dos bens imóveis é maior que sua depreciação acumulada na MSC de encerramento
+D2_00069;Avalia se o valor de despesas exceto-intra na função 09 (Prev. Social) é igual entre a MSC de encerramento e o Anexo I-E da DCA
+D2_00070;Avalia se o valor de despesas exceto-intra na função 10 (Saúde) é igual entre a MSC de encerramento e o Anexo I-E da DCA
+D2_00071;Avalia se o valor de despesas exceto-intra na função 12 (Educação) é igual entre a MSC de encerramento e o Anexo I-E da DCA
+D2_00072;Avalia se o valor de despesas exceto-intra nas funções diferentes de 09, 10 e 12 é igual entre a MSC de encerramento e o Anexo I-E da DCA
+D2_00073;Avalia se o valor de despesas intraorçamentárias com detalhamento de função/subfunção é igual entre a MSC de encerramento e o Anexo I-E da DCA
+D2_00074;Avalia a igualdade entre os saldos finais de RPP pagos e RPNP pagos na MSC de Encerramento e no Anexo I-F da DCA
+D2_00076;Verifica se houve evidenciação de créditos previdenciários parcelados, ou seja, se existir VPA de juros desse parcelamento, deverá haver o registro do crédito no ativo (curto/longo prazo).
+D2_00079;Verifica se os valores pagos antecipadamente estão sendo baixados por competência.
+D2_00081;Verifica se houve evidenciação de obrigações por competência decorrentes de benefícios a empregados
+D2_00082;Verifica se houve movimentação mensal nas contas patrimoniais de depreciação, exaustão ou amortização acumulada de bens móveis.
+D2_00083;Verifica o cumprimento das regras de integridade de DDR
+D2_00084;Avalia se a soma total de passivo financeiro e permanente da DCA é maior ou igual ao total da soma do passivo circulante e não circulante na MSC de dezembro.
+D2_00085;Avalia se o total da soma do passivo financeiro e permanente na DCA é maior ou igual ao total de ativo circulante e passivo circulante na DCA.
+D2_00086;Verifica se houve reconhecimento de VPD com material de consumo em todos os meses.
+D2_00087;Verifica se houve reconhecimento de VPD com serviços em todos os meses.
+D2_00088;Verifica se houve reconhecimento de variação patrimonial aumentativa com Transferências Intergovernamentais em todos os meses.
+D2_00089;Verifica a existência de VPD de Variações Monetárias e Cambiais quando foram informados valores de Obrigações decorrentes de empréstimos e financiamentos externos.
+D2_00093;Verifica se foi reconhecido, mensurado e evidenciado a movimentação patrimonial de consumo nas contas de almoxarifado (grupo 11561).
+D2_00094;Verificar se existem despesas previdenciárias devidamente registradas no período para servidores do RPPS.
+D2_00095;Verificar se existem despesas previdenciárias devidamente registradas no período para funcionários contratados sob RGPS.
+D2_00097;Verificar se o valor total transferido pela União por meio de transferências especiais de emendas individuais é menor ou igual ao valor total de receitas decorrentes dessas transferências registrados pelo ente.
+D3_00001;Avalia a correta informação do déficit ou superávit orçamentário no Anexo 01 do RREO
+D3_00002;Igualdade da Informação de despesas orçamentárias entre os anexos 1 e 2 do RREO
+D3_00005;Igualdade da Receita Corrente Líquida (RCL) entre o Anexo 03 do RREO e os Anexos 01, 02, 03 e 04 do RGF do poder executivo
+D3_00006;Igualdade da Dívida Consolidada Líquida (DCL) entre o Anexo 06 do RREO e o Anexo 02 do RGF do poder executivo
+D3_00009;Igualdade dos restos a pagar processados e não processados entre o Anexo 07 do RREO e o Anexo 05 do RGF de todos os poderes/órgãos
+D3_00010;Igualdade da Receita Corrente Líquida (RCL) no Anexo 01 do RGF de todos os poderes/órgãos
+D3_00011;Dedução de inativos e pensionistas com recursos vinculados menor ou igual ao valor com inativos e pensionistas no Anexo 01 do RGF de todos os poderes/órgãos
+D3_00012;Informação de valores negativos no RREO
+D3_00013;Informação de valores negativos no RGF de todos os poderes/órgãos
+D3_00014;Igualdade das Transferências Obrigatórias da União Relativas às Emendas Individuais nos Anexos 01, 02 e 04 do RGF do poder executivo
+D3_00015;Igualdade das Transferências Relativas às Emendas Individuais entre o Anexo 03 do RREO e o Anexo 01 do RGF do poder executivo
+D3_00016;Igualdade das Transferências Relativas às Emendas de bancada entre o Anexo 03 do RREO e o Anexo 01 do RGF do poder executivo
+D3_00017;Igualdade entre os Restos a Pagar (Processados e Não-Processados) Pagos no Exercício do Anexo 6 do RREO com os Restos a Pagar (Processados e Não-Processados) Pagos do Anexo 7 do RREO
+D3_00021;Verifica se o somatório do passivo circulante e passivo não circulante (apenas financeiros) é maior ou igual aos Restos a Pagar (liquidados ou em liquidação) da MSC dezembro - PO - Poder Executivo mais PO RPPS
+D3_00022;Igualdade das 'Receitas Correntes Orçamentárias' e 'Receitas Correntes Intraorçamentárias' no Anexo 1 do RREO e dos valores da MSC de dezembro.
+D3_00023;Igualdade das 'Receitas de Capital Orçamentárias' e 'Receitas de Capital Intraorçamentárias' no Anexo 1 do RREO e da MSC de dezembro.
+D3_00024;Igualdade das 'Despesas Correntes Orçamentárias' e 'Despesas Correntes Intraorçamentárias' no Anexo 1 do RREO e dos valores da MSC de dezembro.
+D3_00025;Igualdade das 'Despesas de Capital Orçamentárias' e 'Despesas de Capital Intraorçamentárias' no Anexo 1 do RREO e da MSC de dezembro.
+D3_00026;Verifica os valores de Caixa e Equivalentes de Caixa por grupos de Fontes de Recursos do Anexo 5 do RGF
+D3_00027;Verifica a igualdade entre Dotação atualizada, Despesas empenhadas até o bimestre, Despesas Liquidadas até o bimestre nos Anexos 1 e 6
+D3_00028;Igualdade no total das 'Receitas Realizadas Até o Bimestre' - Anexo 1 e Anexo 6.
+D3_00029;O valor da linha de dedução 'Parcela dedutível referente ao piso salarial do Enfermeiro... deve ser menor ou igual a 90% do somatório dos valores informados na MSC Agregada mensal
+D3_00030;Verificação de igualdade entre o total de receitas previdenciárias, Anexo 4 com o Anexo 6 do RREO
+D3_00032;Verificação de igualdade de Recursos Arrecadados em Exercícios Anteriores (RPPS) entre os anexos 1, 4 e 6 do RREO.
+D3_00033;Verificação de igualdade de Superávit Financeiro Utilizado para Créditos Adicionais entre os anexos 1 e 6 do RREO.
+D3_00034;Verificação de igualdade de Reserva do RPPS entre os anexos 1, 4 e 6 do RREO.
+D3_00035;Verificação de igualdade de Reserva de Contingência entre os anexos 1 e 6 do RREO.
+D3_00037;Verificação da igualdade de Investimentos (intra + exceto intra) do Anexo 1 e do Anexo 9 do RREO.
+D3_00038;Verificação da igualdade de Inversões Financeiras (intra + exceto intra) do Anexo 1 e do Anexo 9 do RREO.
+D3_00039;Verificação da igualdade de Amortização da Dívida (intra + exceto intra) do Anexo 1 e do Anexo 9 do RREO.
+D3_00040;Verificação da igualdade de Receitas de Operações de crédito do Anexo 1 e do Anexo 9 do RREO.
+D3_00044;Igualdade de Transferências da União relativas a remuneração dos agentes comunitários de saúde e de combate às endemias.
+D3_00045;Verifica se foram informados valores negativos em todas a linhas que não sejam totais ou subtotais das colunas referentes aos Restos a Pagar.
+D4_00002;Igualdade da execução da despesa entre o Anexo I-D da DCA e o Anexo 01 do RREO 6ºB.
+D4_00003;Igualdade da execução da despesa por função entre o Anexo I-E da DCA e o Anexo 02 do RREO 6ºB (exceto intraorçamentária).
+D4_00004;Igualdade da execução da despesa por função entre o Anexo I-E da DCA e o Anexo 02 do RREO 6ºB (intraorçamentária).
+D4_00005;Igualdade dos restos a pagar não processados e processados entre o Anexo I-F da DCA e o Anexo 07 do RREO 6ºB.
+D4_00006;Igualdade dos restos a pagar não processados entre o Anexo I-G da DCA e o Anexo 07 do RREO 6ºB.
+D4_00007;Igualdade dos restos a pagar processados entre o Anexo I-G da DCA e o Anexo 07 do RREO 6ºB.
+D4_00019;Igualdade do valor das despesas de capital entre o Anexo I-D da DCA e o Anexo 09 do RREO 6ºB.
+D4_00020;Igualdade nas receitas arrecadadas na MSC de dezembro e no Anexo 01 do RREO 6ºB.
+D4_00025;Igualdade das Despesas Orçamentárias empenhadas, liquidadas e pagas na MSC de dezembro e no RREO 6ºB.
+D4_00026;Igualdade dos Restos a Pagar não processados no Anexo 01 do RREO 6ºB e na MSC de dezembro.
+D4_00027;Avalia se o valor de caixa e equivalente de caixas do Anexo 02 do RGF é menor ou igual ao saldo de caixa e equivalentes do Anexo 01 da DCA.
+D4_00028;Avalia se o valor de caixa e equivalente de caixas do Anexo 05 do RGF é menor ou igual ao saldo de caixa e equivalentes do Anexo 01 da DCA.
+D4_00029;Avalia se o valor de despesas exceto-intra na função 09 (Prev. Social) é igual entre a MSC de Dezembro e o Anexo 02 do RREO.
+D4_00030;Avalia se o valor de despesas exceto-intra na função 10 (Saúde) é igual entre a MSC de Dezembro e o Anexo 02 do RREO.
+D4_00031;Avalia se o valor de despesas exceto-intra na função 12 (Educação) é igual entre a MSC de Dezembro e o Anexo 02 do RREO.
+D4_00032;Avalia se o valor de despesas exceto-intra nas funções diferentes de 09, 10 e 12 é igual entre a MSC de Dezembro e o Anexo 02 do RREO.
+D4_00033;Avalia se o valor de despesas intraorçamentárias com detalhamento de função/subfunção é igual entre a MSC de Dezembro e o Anexo 02 do RREO.
+D4_00034;Avalia a igualdade entre os saldos finais de RPP pagos e RPNP pagos na MSC de Dezembro e no Anexo 07 do RREO.
+D4_00035;Avalia se o valor de caixa e equivalente de caixas do Anexo 05 do RGF é menor ou igual ao saldo de caixa e equivalentes da MSC de encerramento.
+D4_00036;Avalia se o valor de caixa e equivalente de caixas do Anexo 02 do RGF é menor ou igual ao saldo de caixa e equivalentes do Anexo 01 da MSC de encerramento.
+D4_00041;Avalia o impacto nas contas de natureza patrimonial, Passivo Financeiro da DCA, se é maior ou igual a soma de restos a pagar do exercício, bem como dos restos a pagar pendentes de pagamento.
+D4_00042;Relação entre valores restituíveis na MSC e Obrigações Financeiras Extraorçamentárias no Anexo 05 do RGF. O valor do RGF deve ser maior ou igual ao valor apurado na MSC.
+D4_00043;Igualdade entre os valores de Recursos Não Vinculados às Disponibilidades de Caixa e aos Restos a Pagar Processados e Não Processados de exercícios anteriores com os saldos finais da MSC de dezembro.
+D4_00045;Relação entre valores restituíveis na MSC e em Recursos Extraorçamentários no RGF. O valor do RGF deve ser maior ou igual ao valor apurado na MSC.
+NOVA_D1_I;"Verifica se há despesas orçamentárias registradas com o primeiro dígito ""9"" (recursos vinculados) na codificação de fontes."
+NOVA_D1_II;"Verifica se há receitas orçamentárias registradas com o primeiro dígito ""9"" (recursos vinculados) na codificação de fontes."
+NOVA_D1_III;Verifica se há informação de execução de despesas com ações e serviços públicos de saúde detalhados no Código de Acompanhamento Orçamentário (CO) específico.
+NOVA_D1_IV;Verifica se há informação de execução de despesas com manutenção e desenvolvimento do ensino detalhados no Código de Acompanhamento Orçamentário (CO) específico.
+NOVA_D1_V;Verifica se há informação de execução de despesas com remuneração dos profissionais da educação básica com recursos do Fundeb detalhados no Código de Acompanhamento Orçamentário (CO) específico.
+NOVA_D1_VI;Verifica se há a informação complementar AI - Ano de Inscrição de Restos a Pagar na MSC do ente.
+NOVA_D2_I;Verifica as reduções ao valor recuperável de investimentos, imobilizado e intangível: se há VPD de redução ao valor recuperável de investimentos, deve haver o registro na respectiva conta retificadora do balanço
+NOVA_D2_II;Compara os valores de execução de restos a pagar da função saúde do Anexo I-G da DCA com a MSC de encerramento.
+NOVA_D2_III;Compara os valores de execução de restos a pagar da função educação do Anexo I-G da DCA com a MSC de encerramento.
+NOVA_D2_IV;Compara os valores de execução de restos a pagar da função previdência social do Anexo I-G da DCA com a MSC de encerramento.
+NOVA_D2_V;Compara os valores de execução de restos a pagar de todas as funções (exceto função 09, 10 e 12) do Anexo I-G da DCA com a MSC de encerramento.
+NOVA_D2_VI;Compara os valores de execução de restos a pagar intra do Anexo I-G da DCA com a MSC de encerramento.
+NOVA_D2_VII;Verificar se o valor total de transferências do Fundeb efetuadas pela União é igual ao valor total de receitas decorrentes dessas transferências registrado pelo ente.
+NOVA_D2_VIII;Verificar se o valor total de transferências de FPM efetuadas pela União é igual ao valor total de receitas decorrentes dessas transferências registrado pelo ente.
+NOVA_D3_I;"Verifica a igualdade da Contribuição do Servidor para o Plano de Previdência do Anexo 3 RREO e do valor da linha ""Receitas de Contribuições dos Servidores"" do Anexo 4 RREO."
+NOVA_D3_II;Compara as Despesas de Exercícios Anteriores com gastos com pessoal no saldo final da MSC de dezembro e no Anexo 01 do RGF.
+NOVA_D3_III;Verifica a igualdade das Despessa com Compensação Financeira entre os regimes na MSC de dezembro com o Anexo 04 do RREO.
+NOVA_D3_IV;Verifica a igualdade entre o saldo da conta Caixa e Equivalentes de Caixa da MSC de dezembro com o somatório das linhas de Caixa e Equivalentes de Caixa do Anexo 04 do RREO.
+NOVA_D3_V;"Verifica a igualdade do valor da linha ""Valor"", do quadro ""RESERVA ORÇAMENTÁRIA DO RPPS"" do Anexo 4 RREO com o valor a linha "" Reserva Orçamentária do RPPS"", quadro ""Informações Adicionais"" do Anexo 6 RREO"
+NOVA_D3_VI;Verifica se há despesas com inativos indevidamente computadas no cálculo do limite mínimo de ASPS.
+NOVA_D3_VII;Verifica se há despesas com inativos indevidamente computadas no cálculo do limite mínimo de MDE.
+NOVA_D3_VIII;Verifica o detalhamento dos contratos de PPP do ente federado caso haja despesas de PPP
+NOVA_D3_IX;Verifica a igualdade entre o total de receitas de impostos na MSC de dezembro e no SIOPE .
+NOVA_D3_X;Verifica a igualdade entre o total de receitas de Complementação da União ao Fundeb na MSC de dezembro e no SIOPE .
+NOVA_D3_XI;Verifica a igualdade entre o total de receitas de fundeb na MSC de dezembro e no SIOPE .
+NOVA_D3_XII;Verifica a igualdade entre o total de receitas de transferências de impostos na MSC de dezembro e no SIOPE .
+NOVA_D3_XIII;Verifica se as despesas associadas à Informação Complementar CO 1002 estão devidamente ligadas à Função saúde ou encargos especiais com as Fontes ou Destinação de Recursos relacionadas aos impostos e transferências de impostos, incluídas as compensações.
+NOVA_D3_XIV;Verifica se as despesas associadas à Informação Complementar CO 1001 estão devidamente ligadas à Função educação ou encargos especiais com as Fontes ou Destinação de Recursos relacionadas aos impostos e transferências de impostos, incluídas as compensações.
+NOVA_D3_XV;Verificação de igualdade das despesas previdenciárias, comparando o Anexo 4 do RREO e o Anexo 01 do RGF
+NOVA_D3_XVI;Verificação dos valores informados no total das despesas primárias do RPPS, Anexo 4 com o Anexo 6 do RREO
+NOVA_D4_I;Verificação da igualdade das Contribuições dos Segurados do Anexo 04 do RREO com os valores da DCA - Anexo I-C
+NOVA_D4_II;Verificação da igualdade da Receita de Contribuições Patronais do Anexo 04 do RREO com os valores da DCA - Anexo I-C
+NOVA_D4_III;Verificação da igualdade dos Restos a Pagar Empenhados e não Liquidados do exercício do Anexo 05 do RGF com os valores da DCA - Anexo I-D
+NOVA_D4_IV;Verificação da igualdade dos Restos a Pagar Liquidados e não Pagos do exercício do Anexo 05 do RGF com os valores da DCA - Anexo I-D
+NOVA_D4_V;Verificação da igualdade nas receitas (Contribuições, Receita Patrimonial, Receita Agropecuária, Receita Industrial e Receita de Serviços) entre os Anexos 3 do RREO com os valores da DCA - Anexo I-C
+NOVA_D4_VI;Verificação da igualdade dos valores das deduções do Fundeb na DCA - Anexo I-C com os valores da dedução de Receita para Formação do FUNDEB do Anexo 3 do RREO
